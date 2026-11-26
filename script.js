@@ -10,5 +10,5 @@ document.getElementById('contact-form').addEventListener('submit', function(e) {
     'Nom : ' + data.get('name') + '\nEntreprise : ' + data.get('company') +
     '\nE-mail : ' + data.get('email') + '\n\nProjet :\n' + data.get('message')
   );
-  window.location.href = 'mailto:jesuislanonneversion@outlook.fr?subject=' + subject + '&body=' + body;
+  window.location.href = 'mailto:emeryroussel38@gmail.com?subject=' + subject + '&body=' + body;
 });
